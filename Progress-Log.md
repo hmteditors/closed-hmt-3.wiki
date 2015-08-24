@@ -10,4 +10,4 @@
 
 - deal with 80/142 issues on 42r
 - need character help with ὁπλήσεως, needs diaeresis over the eta, then sic it
-- start with urn:cts:greekLit:tlg5026.msA.hmt:3.673@έλειν[1] 
+- start with urn:cts:greekLit:tlg5026.msA.hmt:3.674@ἄρθον[1]
