@@ -11,3 +11,11 @@
 - deal with 80/142 issues on 42r
 - need character help with ὁπλήσεως, needs diaeresis over the eta, then sic it
 - start with urn:cts:greekLit:tlg5026.msA.hmt:3.674@ἄρθον[1]
+
+8/25
+
+- finished all issues
+     - the remaining ones need byzortho or extra help
+- passed through all scholia for persName taggs
+- did all q's for non-main
+- **need to**: do q's for main and check abbrs and other ms issues
