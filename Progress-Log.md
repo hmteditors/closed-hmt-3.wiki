@@ -22,4 +22,5 @@
 
 9/30
 
+- done with 42r
 - need capital with a diaeresis for Ixion in main674
