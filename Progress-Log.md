@@ -19,3 +19,7 @@
 - passed through all scholia for persName taggs
 - did all q's for non-main
 - **need to**: do q's for main and check abbrs and other ms issues
+
+9/30
+
+- need capital with a diaeresis for Ixion in main674
