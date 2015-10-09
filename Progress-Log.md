@@ -24,3 +24,7 @@
 
 - done with 42r
 - need capital with a diaeresis for Ixion in main674
+
+10/9
+
+- first 13 issues on 42v
