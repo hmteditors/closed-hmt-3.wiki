@@ -28,3 +28,9 @@
 10/9
 
 - first 13 issues on 42v
+
+10/25
+
+- finished issues on 42v
+- **need to readdress 42r with new byzorthos done**
+- **need to clean up markup on 42v**
