@@ -38,3 +38,8 @@
 10/26
 
 - finished cleaning up markup on 42v
+
+11/6
+
+- validated 43r and 43v
+- **need to clean up markup on those two pages**
